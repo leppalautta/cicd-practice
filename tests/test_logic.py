@@ -1,6 +1,6 @@
 """Юнит-тесты бизнес-логики. Их будет прогонять CI на каждый push."""
 
-from app.logic import slugify, word_count
+from app.logic import slugify, word_count, char_count
 
 
 def test_slugify_basic():
