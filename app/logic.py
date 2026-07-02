@@ -26,3 +26,10 @@ def slugify(text: str) -> str:
 def word_count(text: str) -> int:
     """Считает количество слов в строке."""
     return len(text.split())
+
+
+
+
+def char_count(text: str) -> int:
+    """Считает количество символов без учёта пробелов."""
+    return len(text.replace(" ", ""))
