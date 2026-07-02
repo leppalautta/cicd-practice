@@ -15,7 +15,7 @@ def slugify(text: str) -> str:
         "  Привет, Мир!  " -> "privet-mir"  (нет — кириллицу пока не транслитерируем)
         "Multiple   spaces"-> "multiple-spaces"
     """
-    text = text.strip()
+    text = text.strip().lower()
     # оставляем только буквы/цифры латиницы и пробелы
     text = re.sub(r"[^a-z0-9\s-]", "", text)
     # схлопываем любые пробелы/дефисы в один дефис
